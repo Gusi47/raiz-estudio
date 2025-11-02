@@ -1,0 +1,60 @@
+---
+import Top from "../components/Top.astro";
+import NavMenu from "../components/NavMenu.astro";
+import Footer from "../components/Footer.astro";
+import "../scss/base/_globales.scss";
+import "../scss/featurs/_scroll.scss";
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Diseño Web, fotografía profesional" />
+    <meta name="theme-color" content="#272a2d" />
+    <link rel="icon" href="/img/favicom.png" />
+    <link rel="apple-touch-icon" href="/favicom.png" />
+    <meta name="generator" content={Astro.generator} />
+    <meta property="og:title" content="Raiz Estudio" />
+    <meta
+      property="og:description"
+      content="Diseño de paginas web, fotografía profesional"
+    />
+    <meta name:'description' content={description} />
+    <meta name="twwiter:card" content="summary" />
+
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Raiz Estudio | {title}</title>
+  </head>
+
+  <body>
+    <NavMenu />
+    <main>
+      <slot />
+    </main>
+    <Top />
+    <Footer />
+    <script type="module" src="/src/scripts/scroll-animaciones.js" is:inline
+    ></script>
+  </body>
+</html>

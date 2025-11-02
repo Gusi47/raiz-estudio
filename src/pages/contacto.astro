@@ -1,0 +1,48 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../scss/contacto/_contacto.scss";
+import "../scss/featurs/_linea.scss";
+import "../scss/base/_utilidades.scss";
+
+---
+
+<Layout title="Contacto" description="Diseño Web, fotografía profesional">
+  <div class="entrada">
+    <div class="cabecera-contacto">
+      <h1 class="cabecera-contacto__h1c">Contacto</h1>
+      <div class="linea">
+        <img class="linea__lineas" src="/img/linea.png" alt="linea" />
+      </div>
+    </div>
+
+    <main class="conte-contacto hidden">
+      <section class="contact">
+        <a href="mailto:facundocostafotografia@gmail.com">
+          <img class="contact__logoc" src="/img/mail.png" alt="logo mail" /></a
+        >
+      </section>
+      <section class="contact">
+        <a href="tel:+34624453418" target="_blank"
+          ><img
+            class="contact__logoc"
+            src="/img/celu.png"
+            alt="logo movil"
+          /></a
+        >
+      </section>
+      <section class="contact">
+        <a
+          class="contact__parrafoc"
+          href="https://wa.me/+34650335084"
+          target="_blank"
+          ><img
+            class="contact__logoc"
+            src="/img/whatsapp.png"
+            alt="logo whatsapp"
+          /></a
+        >
+      </section>
+    </main>
+  </div>
+</Layout>
+

@@ -1,0 +1,282 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../scss/portfolio/_portfolio-foto.scss";
+import "../scss/featurs/_linea.scss";
+import "../scss/featurs/_scroll.scss";
+import "../scss/base/_utilidades.scss";
+---
+
+<Layout
+  title="Portafolio/Fotograía"
+  description="Diseño Web, fotografía profesional"
+>
+  <div class="entrada">
+    <div class="conte-portafolio">
+      <div class="portfolio">
+        <h1 class="portfolio__h1p">
+          Imágenes que cuentan historias. Trabajo con marcas gastronómicas,
+          restaurantes y productores para mostrar lo mejor de sus creaciones.
+        </h1>
+        <div class="linea">
+          <img class="linea__lineas" src="/img/linea.png" alt="linea" />
+        </div>
+      </div>
+    </div>
+
+    <div class="galeria">
+      <section class="gallery" id="portafolio">
+        <div class="contenedor">
+          <div class="contenedor-galeria">
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-1.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-2.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-2,2.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-3.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-4.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-5.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-5,5.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-6.png"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-7.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-8.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-8,1.JPG"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-9.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-10.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-11.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-12.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-13.JPG"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-14.JPG"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-15.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-16.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-17.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-18.jpg"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-19.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-21.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-22.WEBP"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-23.webp"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-24.JPG"
+              alt="galeria de imagenes"
+            />
+            <img
+              class="img-galeria"
+              src="/img/portfolio-foto/foto-25.JPG"
+              alt="galeria de imagenes"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="imagen-light">
+        <i class="fas fa-times close"></i>
+        <img src="./img/img-3.jpg" alt="fondo" class="agregar-imagen" />
+      </section>
+    </div>
+  </div>
+</Layout>
+
+<script is:inline>
+  const imagenes = document.querySelectorAll(".img-galeria");
+  const imagenesLight = document.querySelector(".agregar-imagen");
+  const contenedorLight = document.querySelector(".imagen-light");
+
+  imagenes.forEach((imagen) => {
+    imagen.addEventListener("click", () => {
+      aparecerImagen(imagen.getAttribute("src"));
+    });
+  });
+
+  contenedorLight.addEventListener("click", (e) => {
+    if (e.target !== imagenesLight) {
+      contenedorLight.classList.remove("show");
+      imagenesLight.classList.remove("showImage");
+    }
+  });
+
+  const aparecerImagen = (imagen) => {
+    imagenesLight.src = imagen;
+    contenedorLight.classList.add("show");
+    imagenesLight.classList.add("showImage");
+  };
+</script>
+
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+
+  .contenedor {
+    width: 100%;
+    padding: 10rem 0;
+    overflow: hidden;
+    margin: auto;
+  }
+
+  .gallery {
+    background: #f2f2f2;
+  }
+
+  .contenedor-galeria {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .img-galeria {
+    object-fit: cover;
+    width: 300px;
+    height: 300px;
+    display: block;
+
+    box-shadow: 0 0 6px rgb(0, 0, 0, 0.5);
+    cursor: pointer;
+  }
+
+  .img-galeria:hover {
+    transition: all 0.5s ease-in-out;
+    transform: scale(1.1);
+  }
+
+  .imagen-light {
+    position: fixed;
+    background: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translate(100%);
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .show {
+    transform: translate(0);
+  }
+
+  .agregar-imagen {
+    object-fit: cover;
+    width: 90%;
+
+    transform: scale(0);
+    transition: transform 0.3s 0.2s;
+  }
+  @media (min-width: 780px) {
+    .agregar-imagen {
+      width: 60%;
+    }
+  }
+
+  .showImage {
+    transform: scale(1);
+  }
+
+  .close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    cursor: pointer;
+    color: red;
+    font-size: 25px;
+  }
+</style>

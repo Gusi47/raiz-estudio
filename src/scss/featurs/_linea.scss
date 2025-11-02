@@ -1,0 +1,18 @@
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+
+.linea {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    &__lineas {
+        width: 80%;
+       margin-bottom: 5rem;
+
+       @include m.tablet {
+        width: 100%;
+      }
+    }
+}

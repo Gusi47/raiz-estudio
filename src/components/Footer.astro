@@ -1,0 +1,63 @@
+---
+import "../scss/featurs/_footer.scss";
+
+---
+
+<footer class="footer">
+    <div class="parraf">
+        
+        <p class="parraf__textof">La Vall Duixo, Castellón</p>
+    </div>
+    <div class="logof hidden ">
+        <img class="logof__imgf" src="/img/raiz-redondo-web.png" alt="logo">
+    </div>
+    <div class="parraf">
+        <!-- <p class="parraf__textof">624453418</p>
+        <p class="parraf__textof">facucostafotografia@gmail.com</p> -->
+        <a href="https://www.instagram.com/facuginescosta/" target="_blank"><img
+          class="parraf__logof"
+          src="/img/instagram.png"
+          alt="logo instagram"
+        /></a> 
+    </div>
+
+</footer>
+
+
+
+<script>
+    /* Variable para acceder las secciones con la clase "hidden" */
+  
+    const seccionesOcultas = document.querySelectorAll(".hidden");
+  
+    /* El Observer*/
+  
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("mostrar", entry.isIntersecting);
+          if(entry.isIntersecting) observer.unobserve(entry.target);
+        });
+      },
+  
+      { threshold: 0.8 }
+    );
+  
+    seccionesOcultas.forEach((seccion) => observer.observe(seccion));
+  </script>
+  
+  <style>
+    .hidden {
+      opacity: 0;
+      transform: scale(0);
+      transition: all ease-out 0.4s;
+       
+    }
+  
+    .mostrar {
+      opacity: 1;
+      transform: scale(1);
+      
+    }
+  </style>
+  

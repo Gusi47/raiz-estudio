@@ -1,0 +1,82 @@
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.nosotros {
+  width: 100%;
+  height: 100%;
+  @include m.flex(flex, column, center, center);
+  gap: 3rem;
+
+  @include m.tablet {
+    height: 100vh;
+  }
+}
+
+.cabecera-about {
+  height: 75vh;
+  @include m.bgImage("/img/fondo-2.jpg");
+  @include m.flex(flex, column, center, center);
+  gap: 3rem;
+
+  &__h1a {
+    font-size: clamp(4rem, 5vw, 7rem);
+    font-weight: 700;
+    color: v.$crema;
+  }
+}
+
+.conte-about {
+  width: 85%;
+  height: 100%;
+  margin: 8rem auto;
+  @include m.flex(flex, column, center, center);
+
+  @include m.tablet {
+    width: 80%;
+    margin: 0 auto;
+    height: 100vh;
+    margin-top: 0;
+    @include m.flex(flex, row, space-between, center);
+    gap: 15rem;
+  }
+}
+
+.conte-foto {
+  width: 60%;
+}
+.foto-about {
+  width: 100%;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: v.$naranja;
+
+  &__imga {
+    display: inline-block;
+    border-radius: 15px;
+    width: 100%;
+    transform: translate(35px, -18px);
+  }
+}
+
+.sobre-mi {
+  width: 90%;
+
+  @include m.tablet {
+    width: 90%;
+  }
+
+  &__h2a {
+    font-size: clamp(2rem, 2.5vw, 3rem);
+    font-weight: 700;
+    color: v.$naranja;
+    margin: 4rem 0;
+  }
+
+  &__pa {
+    font-size: clamp(1.7rem, 1.8vw, 2rem);
+    font-weight: 200;
+    color: v.$crema;
+  }
+}

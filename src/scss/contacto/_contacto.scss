@@ -1,0 +1,50 @@
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.cabecera-contacto {
+  height: 75vh;
+  @include m.bgImage("/img/fondo-3.webp");
+  @include m.flex(flex, column, center, center);
+  gap: 3rem;
+
+  &__h1c {
+    font-size: clamp(4rem, 5vw, 7rem);
+    font-weight: 700;
+    color: v.$crema;
+  }
+}
+
+.conte-contacto {
+  @include m.grid(1, 1fr);
+  justify-items: center;
+  align-items: center;
+  margin-top: 15rem;
+  padding: 5rem 0;
+  width: 100%;
+  height: 100%;
+  gap: 5rem;
+  @include m.tablet {
+    @include m.grid(3, 1fr);
+    height: 60vh;
+    margin-top: 0;
+  }
+}
+
+.contact {
+  background-color: v.$crema;
+  width: 60%;
+  height: 20vh;
+  border-radius: 10px;
+  @include m.flex(flex, column, center, center);
+
+  &__logoc {
+    width: clamp(6rem, 8vw, 10rem);
+  }
+
+  &__parrafom {
+    font-size: clamp(1.5rem, 1.8vw, 2.2rem);
+    font-weight: 100;
+    color: v.$negro-nuevo;
+    padding: 0 2rem;
+  }
+}

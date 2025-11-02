@@ -1,0 +1,89 @@
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.nosotros {
+  width: 100%;
+  padding: 5rem 3rem;
+  height: 100%;
+
+  @include m.flex(flex, column, space-evenly, center);
+
+  @include m.tablet {
+    height: 100vh;
+  }
+
+  &__h2s {
+    font-size: clamp(4rem, 5vw, 7rem);
+    font-weight: 700;
+    color: v.$crema;
+  }
+}
+
+.cabeceran {
+  width: 100%;
+  @include m.flex(flex, column, space-evenly, center);
+  gap: 2rem;
+  &__h2n {
+    font-size: clamp(3rem, 3.5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: v.$crema;
+  }
+}
+
+.grid-nosotros {
+  width: 80%;
+  @include m.flex(flex, column, center, center);
+  gap: 8rem;
+
+  @include m.tablet {
+    @include m.flex(flex, row, center, center);
+    gap: 15rem;
+  }
+}
+
+.textos-flex {
+  @include m.flex(flex, column, center, flex-start);
+  width: 100%;
+  gap: 4rem;
+  @include m.tablet {
+    width: 80%;
+  }
+
+  &__parrag {
+    font-size: clamp(1.8rem, 2vw, 2.5rem);
+    font-weight: 200;
+    color: v.$crema;
+  }
+
+  &__botong {
+    font-size: clamp(1.5rem, 1.8vw, 2rem);
+    font-weight: 500;
+    color: v.$negro-nuevo;
+    background-color: v.$crema;
+    padding: 1rem 2rem;
+    border-radius: 2px;
+    margin-top: 2rem;
+    transition: all 0.3s;
+    cursor: pointer;
+    &:hover {
+      background-color: v.$naranja;
+      color: v.$negro-nuevo;
+    }
+  }
+}
+
+.img-flex {
+  width: clamp(25rem, 35vw, 50rem);
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: v.$naranja;
+  &__fotog {
+    display: inline-block;
+    border-radius: 15px;
+    width: clamp(25rem, 35vw, 50rem);
+    transform: translate(35px, -18px);
+  }
+}

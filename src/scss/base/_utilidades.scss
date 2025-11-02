@@ -1,0 +1,22 @@
+@use "../base/variables" as v;
+
+
+
+.entrada {
+  animation: entrada 0.8s ease-in normal;
+}
+
+@keyframes entrada {
+  from {
+     
+      opacity: 0;
+  }
+
+  to {
+  
+      opacity: 1;
+  }
+}
+
+
+

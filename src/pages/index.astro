@@ -1,0 +1,231 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../scss/home/_header.scss";
+import "../scss/home/_servicios.scss";
+import "../scss/base/_utilidades.scss";
+import "../scss/home/_nosotros.scss";
+import "../scss/home/_fixed.scss";
+import "../scss/home/_metodologia.scss";
+import "../scss/home/_trabajos.scss";
+import "../scss/featurs/_linea.scss";
+import "../scss/featurs/_scroll.scss";
+---
+
+<Layout title="Inicio" description="Diseño Web, fotografía profesional">
+  <div class="entrada">
+    <main class="conte-home hidden">
+      <div class="imagenh">
+        <img
+          class="imagenh__pngh"
+          src="/img/logo-webp.webp"
+          alt="imagen de fondo"
+        />
+      </div>
+      <div class="titulosh">
+        <h1 class="titulosh__h1h">El origen de tus ideas</h1>
+      </div>
+    </main>
+
+    <section class="servicio">
+      <div class="cabecera">
+        <h2 class="cabecera__h2s hidden">Qué puedo hacer por tu marca?</h2>
+        <div class="linea">
+          <img class="linea__lineas" src="/img/linea.png" alt="linea" />
+        </div>
+      </div>
+
+      <article class="servicios">
+        <div class="conte-servicios hidden">
+          <img
+            class="conte-servicios__icono"
+            src="/img/web.png"
+            alt="logo web"
+          />
+          <div class="conte-text">
+            <h3 class="conte-text__h3ser">
+              Diseño y desarrollo de sitios web rapidos y de alta calidad.
+            </h3>
+            <p class="conte-text__parrafose">
+              Creación de páginas web de alta calidad con diseño atractivo y
+              personalizado para su negocio, realizados con Astro o WordPress,
+              optimizados para móviles y fáciles de gestionar.
+            </p>
+          </div>
+        </div>
+
+        <div class="conte-servicios hidden">
+          <img
+            class="conte-servicios__icono"
+            src="/img/camara.png"
+            alt="logo web"
+          />
+
+          <div class="conte-text">
+            <h3 class="conte-text__h3ser">
+              Fotografia profesional optimizadas para web.
+            </h3>
+
+            <p class="conte-text__parrafose">
+              Imágenes de alta calidad para menús, tiendas online o redes
+              sociales, logrando la mejor calidad para el rendimiento del sitio
+              web.
+            </p>
+          </div>
+        </div>
+        <div class="conte-servicios hidden">
+          <img
+            class="conte-servicios__icono"
+            src="/img/seo.png"
+            alt="logo web"
+          />
+
+          <div class="conte-text">
+            <h3 class="conte-text__h3ser">
+              SEO, mantenimiento y actualización.
+            </h3>
+            <p class="conte-text__parrafose">
+              Ofrecemos servicio de posicionamiento, mantenimiento,A
+              actualización y seguridad.
+            </p>
+          </div>
+        </div>
+      </article>
+      <a href="contacto" class="servicio__btnserv">Quiero mi web</a>
+    </section>
+
+    <section class="nosotros">
+      <div class="cabeceran">
+        <h2 class="cabeceran__h2n hidden">
+          Desarrollo Web y Fotografía, las dos pasiones.
+        </h2>
+        <div class="linea">
+          <img class="linea__lineas" src="/img/linea.png" alt="linea" />
+        </div>
+      </div>
+
+      <article class="grid-nosotros">
+        <div class="textos-flex">
+          <p class="textos-flex__parrag">
+            Raíz Estudio nació de una semilla de curiosidad y pasión,…
+          </p>
+
+          <a href="nosotros" class="textos-flex__botong"> Leer mas... </a>
+        </div>
+        <div class="img-flex hidden">
+          <img
+            class="img-flex__fotog"
+            src="/img/foto-2-.webp"
+            alt="foto de camara"
+          />
+        </div>
+      </article>
+    </section>
+
+    <section class="fixed"></section>
+
+    <section class="metodologia">
+      <div class="metodo">
+        <p class="metodo__parram">
+          Dos habilidades que pueden resolver problemas y dar fluidez al trabajo
+          de los clientes.
+        </p>
+        <div class="linea">
+          <img
+            class="linea__lineas"
+            src="/img/linea.png"
+            alt="linea separador"
+          />
+        </div>
+      </div>
+
+      <div class="metodos">
+        <div class="conte-gridm">
+          <section class="articulo hidden">
+            <span class="articulo__spanm">1</span>
+            <img
+              class="articulo__lineam"
+              src="/img/linea.png"
+              alt="linea separador"
+            />
+            <div class="parrafo-meto">
+              <p class="parrafo-meto__parrafom">
+                Contactar con el cliente y conocer todo sobre tu negocio.
+              </p>
+            </div>
+          </section>
+          <section class="articulo hidden">
+            <span class="articulo__spanm">2</span>
+            <img
+              class="articulo__lineam"
+              src="/img/linea.png"
+              alt="linea separador"
+            />
+            <div class="parrafo-meto">
+              <p class="parrafo-meto__parrafom">
+                Ver cómo ayudar y de qué manera se puede llevar a cabo.
+              </p>
+            </div>
+          </section>
+          <section class="articulo hidden">
+            <span class="articulo__spanm">3</span>
+            <img
+              class="articulo__lineam"
+              src="/img/linea.png"
+              alt="linea separador"
+            />
+            <div class="parrafo-meto">
+              <p class="parrafo-meto__parrafom">
+                Crear agenda de trabajo, resolver dudas y si estamos de acuerdo,
+                manos a la obra!
+              </p>
+            </div>
+          </section>
+          <section class="articulo hidden">
+            <span class="articulo__spanm">4</span>
+            <img
+              class="articulo__lineam"
+              src="/img/linea.png"
+              alt="linea separador"
+            />
+            <div class="parrafo-meto">
+              <p class="parrafo-meto__parrafom">
+                Informar los avances, las necesidades que surjan en el camino,
+                los resultados que estamos obteniendo con respecto a los
+                objetivos planteados
+              </p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="trabajos">
+      <div class="cabecerat">
+        <div class="conte-cabecera">
+          <h2 class="conte-cabecera__h2t">
+            Diseño web + fotografía para marcas que quieren destacar.
+          </h2>
+
+          <div class="linea">
+            <img class="linea__lineas" src="/img/linea.png" alt="linea" />
+          </div>
+        </div>
+
+        <div class="conte-port">
+          <article class="artic">
+            <h3 class="artic__h3p hidden">
+              Sitios web que comunican y convierten.
+            </h3>
+            <a href="portfolio-web" class="artic__porta"> Ver trabajos </a>
+          </article>
+          <article class="artic">
+            <h3 class="artic__h3p hidden">Imágenes que cuentan historias.</h3>
+            <a href="portfolio-fotografia" class="artic__porta">
+              Ver trabajos
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

@@ -1,0 +1,46 @@
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.conte-home {
+  width: 100%;
+  height: 100vh;
+
+  @include m.flex(flex, column, space-around, center);
+}
+
+.titulosh {
+  animation: entrada 0.8s ease-in normal;
+
+  @keyframes entrada {
+    from {
+      transform: translatey(-100%);
+      opacity: 0;
+    }
+
+    to {
+      transform: translatey(0%);
+      opacity: 1;
+    }
+  }
+
+  &__h1h {
+    font-size: clamp(2.8rem, 5vw, 5rem);
+    color: v.$crema;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+  }
+}
+
+.imagenh {
+  width: 80%;
+  padding-top: 12rem;
+  &__pngh {
+    margin: 0 auto;
+    width: 100%;
+
+    @include m.tablet {
+      width: 40%;
+    }
+  }
+}
